@@ -1,0 +1,4 @@
+ranking,modelo,f1_tabular_mean,f1_tabular_std,f1_textual_std_mean,f1_textual_std_std,f1_textual_grp_mean,f1_textual_grp_std,f1_hibrido_std_mean,f1_hibrido_std_std,f1_hibrido_grp_mean,f1_hibrido_grp_std,sobreestimacion_leakage,tiempo_cv_agrupado_s
+1,XGBoost,0.3460,0.0027,0.8122,0.0280,0.4418,0.1085,0.7525,0.0288,0.4490,0.1193,0.3035,76.668832
+2,Reg. Logistica,0.3150,0.0017,0.7937,0.0180,0.4100,0.0767,0.7579,0.0179,0.3894,0.0430,0.3685,41.640554
+3,MLP Ligero,0.3408,0.0029,0.7819,0.0306,0.4299,0.1663,0.7929,0.0435,0.3146,0.1767,0.4783,8.196076

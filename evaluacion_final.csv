@@ -1,0 +1,7 @@
+estimacion,f1_macro
+Trivial,0.3084
+Tabular solo (XGBoost),0.3460
+Textual honesto (XGBoost CV agrupado),0.4418
+Hibrido CV-estandar (optimista),0.7525
+Hibrido CV-agrupado (honesto),0.4490
+Hold-out oficial corregido,0.7414

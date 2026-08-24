@@ -1,0 +1,18 @@
+# Core versions captured in the final notebook execution.
+pandas==3.0.3
+numpy==2.4.6
+scikit-learn==1.8.0
+xgboost==1.7.5
+
+# Analysis, visualization and reproducibility support.
+scipy
+matplotlib
+seaborn
+joblib
+jupyter
+tqdm
+ipywidgets
+
+# Optional explainability sections in the extended notebook.
+shap
+lime
